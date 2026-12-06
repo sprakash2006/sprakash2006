@@ -127,12 +127,7 @@ MediChain gives patients true ownership of their medical history.
 ## 📊 By the numbers
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=sprakash2006&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00E5FF&icon_color=1f6feb&include_all_commits=true&count_private=true" />
-  <img height="170" src="https://streak-stats.demolab.com?user=sprakash2006&theme=tokyonight&hide_border=true&background=0d1117&ring=00E5FF&fire=1f6feb&currStreakLabel=00E5FF" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sprakash2006&bg_color=0d1117&color=00E5FF&line=1f6feb&point=ffffff&area=true&hide_border=true" width="95%"/>
+  <img src="https://streak-stats.demolab.com?user=sprakash2006&theme=tokyonight&hide_border=true&background=0d1117&ring=00E5FF&fire=1f6feb&currStreakLabel=00E5FF" />
 </p>
 
 <p align="center">
