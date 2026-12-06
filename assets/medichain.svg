@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520">
+<defs>
+<radialGradient id="ga" cx="0%" cy="0%" r="70%">
+<stop offset="0" stop-color="#00e5ff" stop-opacity=".16"/><stop offset="1" stop-color="#00e5ff" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="gb" cx="100%" cy="100%" r="60%">
+<stop offset="0" stop-color="#8b5cf6" stop-opacity=".22"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="title" x1="0" x2="1">
+<stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#7df9ff"/>
+</linearGradient>
+<linearGradient id="wire" gradientUnits="userSpaceOnUse" x1="150" y1="0" x2="1050" y2="0">
+<stop offset="0" stop-color="#00e5ff"/><stop offset="1" stop-color="#a78bfa"/>
+</linearGradient>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+<circle cx="1" cy="1" r="1" fill="#ffffff" fill-opacity=".06"/>
+</pattern>
+<filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+<feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+<clipPath id="c"><rect width="1200" height="520" rx="26"/></clipPath>
+<style>
+.mono{font-family:'Cascadia Code','JetBrains Mono',Consolas,'SFMono-Regular',Menlo,monospace}
+.sans{font-family:'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif}
+.dash{stroke-dasharray:6 8;animation:flow 1.2s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-28}}
+.node{animation:breathe 3s ease-in-out infinite}
+@keyframes breathe{50%{stroke-opacity:1}}
+.n2{animation-delay:.6s}.n3{animation-delay:1.2s}.n4{animation-delay:1.8s}
+.blk{animation:mint 4s ease-in-out infinite;opacity:.25}
+.b2{animation-delay:1s}.b3{animation-delay:2s}.b4{animation-delay:3s}
+@keyframes mint{0%,100%{opacity:.25}20%,40%{opacity:1}}
+</style>
+</defs>
+<g clip-path="url(#c)">
+<rect width="1200" height="520" fill="#060912"/>
+<rect width="1200" height="520" fill="url(#dots)"/>
+<rect width="1200" height="520" fill="url(#ga)"/>
+<rect width="1200" height="520" fill="url(#gb)"/>
+<!-- header -->
+<text class="mono" x="56" y="70" font-size="14" fill="#00e5ff" letter-spacing="3">FLAGSHIP · 01 · 2025 → NOW</text>
+<text class="sans" x="52" y="140" font-size="68" font-weight="800" fill="url(#title)" letter-spacing="-1.5">MediChain</text>
+<text class="sans" x="56" y="182" font-size="22" fill="#c9d4e5">Your health records. <tspan fill="#7df9ff">Your keys.</tspan> <tspan fill="#c4b5fd">Your chain.</tspan></text>
+<text class="mono" x="56" y="214" font-size="14" fill="#6b7a90">Role: CTO &amp; Co-Founder — architected app, portal, backend &amp; contracts</text>
+<!-- right: feature list -->
+<g class="mono" font-size="14" fill="#8b98ad">
+<g transform="translate(760,64)">
+<rect width="384" height="160" rx="16" fill="#0b1120" stroke="#ffffff" stroke-opacity=".07"/>
+<text x="22" y="36"><tspan fill="#2ee59d">✓</tspan>  AES-256 encrypted records on IPFS</text>
+<text x="22" y="66"><tspan fill="#2ee59d">✓</tspan>  Immutable audit trail on Polygon</text>
+<text x="22" y="96"><tspan fill="#2ee59d">✓</tspan>  Gasless UX via ERC-2771 relayer</text>
+<text x="22" y="126"><tspan fill="#2ee59d">✓</tspan>  Secure read-only doctor viewer</text>
+</g>
+</g>
+<!-- flow diagram -->
+<g transform="translate(0,262)">
+<path id="wire" d="M150 90 H1050" stroke="url(#wire)" stroke-opacity=".25" stroke-width="2" fill="none"/>
+<path class="dash" d="M150 90 H1050" stroke="url(#wire)" stroke-width="2" fill="none"/>
+<!-- packets -->
+<g filter="url(#glow)">
+<rect x="-7" y="-7" width="14" height="14" rx="3" fill="#00e5ff">
+<animateMotion dur="4s" repeatCount="indefinite" path="M150 90 H1050"/>
+</rect>
+<rect x="-5" y="-5" width="10" height="10" rx="2" fill="#a78bfa">
+<animateMotion dur="4s" begin="-2s" repeatCount="indefinite" path="M150 90 H1050"/>
+</rect>
+</g>
+<!-- nodes -->
+<g class="mono" text-anchor="middle">
+<g transform="translate(150,90)">
+<circle r="48" fill="#0b1324" stroke="#00e5ff" stroke-opacity=".4" stroke-width="2" class="node"/>
+<text y="10" font-size="30">📱</text>
+<text y="80" font-size="15" fill="#e6edf3">Patient</text>
+<text y="100" font-size="12" fill="#6b7a90">Flutter · React</text>
+</g>
+<g transform="translate(375,90)">
+<circle r="48" fill="#0b1324" stroke="#2ee59d" stroke-opacity=".4" stroke-width="2" class="node n2"/>
+<text y="10" font-size="30">🔐</text>
+<text y="80" font-size="15" fill="#e6edf3">Encrypt</text>
+<text y="100" font-size="12" fill="#6b7a90">AES-256 · Node.js</text>
+</g>
+<g transform="translate(600,90)">
+<circle r="48" fill="#0b1324" stroke="#fcd34d" stroke-opacity=".4" stroke-width="2" class="node n3"/>
+<text y="10" font-size="30">🗂️</text>
+<text y="80" font-size="15" fill="#e6edf3">Store</text>
+<text y="100" font-size="12" fill="#6b7a90">IPFS · Supabase</text>
+</g>
+<g transform="translate(825,90)">
+<circle r="48" fill="#0b1324" stroke="#a78bfa" stroke-opacity=".4" stroke-width="2" class="node n4"/>
+<text y="10" font-size="30">⛓️</text>
+<text y="80" font-size="15" fill="#e6edf3">Audit</text>
+<text y="100" font-size="12" fill="#6b7a90">Solidity · Polygon</text>
+</g>
+<g transform="translate(1050,90)">
+<circle r="48" fill="#0b1324" stroke="#00e5ff" stroke-opacity=".4" stroke-width="2" class="node"/>
+<text y="10" font-size="30">🩺</text>
+<text y="80" font-size="15" fill="#e6edf3">Doctor</text>
+<text y="100" font-size="12" fill="#6b7a90">read-only viewer</text>
+</g>
+</g>
+<!-- mini chain of blocks above audit -->
+<g transform="translate(760,-6)">
+<rect class="blk" x="0" y="0" width="26" height="18" rx="4" fill="#a78bfa"/>
+<rect class="blk b2" x="34" y="0" width="26" height="18" rx="4" fill="#a78bfa"/>
+<rect class="blk b3" x="68" y="0" width="26" height="18" rx="4" fill="#a78bfa"/>
+<rect class="blk b4" x="102" y="0" width="26" height="18" rx="4" fill="#a78bfa"/>
+</g>
+</g>
+<rect x=".5" y=".5" width="1199" height="519" rx="26" fill="none" stroke="#ffffff" stroke-opacity=".08"/>
+</g>
+</svg>
