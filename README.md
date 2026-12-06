@@ -34,24 +34,24 @@ prakash@vit-pune:~$ cat status.txt
 ```console
 prakash@vit-pune:~$ cat experience.log
 
-[2025 - now]          MediChain                        CTO & Co-Founder
-                      Patient-owned medical records. Architected the Flutter app,
-                      React web portal, Node.js backend and Solidity contracts.
-                      - AES-256 encrypted records stored on IPFS
-                      - Immutable access audit trail on Polygon
-                      - Gasless UX through an ERC-2771 relayer
-                      - Secure read-only doctor viewer
+[2025 - now]  MediChain :: CTO & Co-Founder
+  Patient-owned medical records. Architected the Flutter app,
+  React web portal, Node.js backend and Solidity contracts.
+  - AES-256 encrypted records stored on IPFS
+  - Immutable access audit trail on Polygon
+  - Gasless UX through an ERC-2771 relayer
+  - Secure read-only doctor viewer
 
-[May - Oct 2026]      Career Craftly                   Web Developer Intern
-                      Full-stack SaaS for General Practitioners.
-                      - Role-based auth and REST APIs
-                      - AI-powered Medicare (MBS) billing module
-                      - Exam-prep system with PDF reports
-                      stack: Next.js, TypeScript, PostgreSQL, Clerk, Gemini API
+[May - Oct 2026]  Career Craftly :: Web Developer Intern
+  Full-stack SaaS for General Practitioners.
+  - Role-based auth and REST APIs
+  - AI-powered Medicare (MBS) billing module
+  - Exam-prep system with PDF reports
+  stack: Next.js, TypeScript, PostgreSQL, Clerk, Gemini
 
-[Sept 2025]           Indus Connect (ICON), VIT Pune   Website Secretary
-                      Led development and content of the club website and
-                      documented its maintenance process.
+[Sept 2025]  Indus Connect (ICON), VIT Pune :: Website Secretary
+  Led development and content of the club website and
+  documented its maintenance process.
 ```
 
 ```console
@@ -64,15 +64,18 @@ papertrail/       portfolio/
 ```console
 prakash@vit-pune:~$ cat stack.json
 {
-  "languages" : ["JavaScript", "TypeScript", "C++", "Python", "SQL"],
-  "frontend"  : ["React", "Next.js", "React Native", "Flutter", "HTML", "CSS"],
-  "backend"   : ["Node.js", "Express", "REST APIs", "PostgreSQL", "Supabase",
-                 "Firebase", "Redis"],
-  "web3"      : ["Solidity", "Polygon", "IPFS", "ERC-2771"],
-  "ai"        : ["LangChain", "LangGraph", "RAG", "ChromaDB", "OpenAI API",
-                 "Gemini API", "Prompt Engineering"],
-  "data"      : ["NumPy", "Pandas", "Matplotlib", "Supervised Learning"],
-  "tools"     : ["Git", "GitHub", "Postman", "VS Code", "Vercel", "AWS"]
+  "languages": ["JavaScript", "TypeScript", "C++", "Python",
+                "SQL"],
+  "frontend":  ["React", "Next.js", "React Native", "Flutter",
+                "HTML", "CSS"],
+  "backend":   ["Node.js", "Express", "PostgreSQL", "Supabase",
+                "Firebase", "Redis"],
+  "web3":      ["Solidity", "Polygon", "IPFS", "ERC-2771"],
+  "ai":        ["LangChain", "LangGraph", "RAG", "ChromaDB",
+                "OpenAI API", "Gemini API"],
+  "data":      ["NumPy", "Pandas", "Matplotlib", "Supervised ML"],
+  "tools":     ["Git", "GitHub", "Postman", "VS Code", "Vercel",
+                "AWS"]
 }
 ```
 
