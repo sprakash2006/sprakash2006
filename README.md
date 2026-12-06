@@ -18,21 +18,21 @@
 ```
 
 ```console
-prakash@vit-pune:~$ whoami
+prakash@dev:~$ whoami
 Prakash Swami
 B.Tech Computer Engineering @ VIT Pune (2024 - 2028)  |  CGPA 8.84
 
-prakash@vit-pune:~$ cat about.txt
+prakash@dev:~$ cat about.txt
 I build products people actually use: full-stack web apps, on-chain
 health records, and LLM-powered agents. I like owning things end to end,
 from the database schema to the last pixel.
 
-prakash@vit-pune:~$ cat status.txt
+prakash@dev:~$ cat status.txt
 [ OPEN TO WORK ]  SDE / Full-Stack roles  -  2026
 ```
 
 ```console
-prakash@vit-pune:~$ cat experience.log
+prakash@dev:~$ cat experience.log
 
 [2025 - now]  MediChain :: CTO & Co-Founder
   Patient-owned medical records. Architected the Flutter app,
@@ -55,14 +55,14 @@ prakash@vit-pune:~$ cat experience.log
 ```
 
 ```console
-prakash@vit-pune:~$ ls ~/projects
+prakash@dev:~$ ls ~/projects
 medichain/        the-gp-edge/      ai-business-analyst-agent/
 solarmitra/       inboxly/          gharbudget/
 papertrail/       portfolio/
 ```
 
 ```console
-prakash@vit-pune:~$ cat stack.json
+prakash@dev:~$ cat stack.json
 {
   "languages": ["JavaScript", "TypeScript", "C++", "Python",
                 "SQL"],
@@ -80,7 +80,7 @@ prakash@vit-pune:~$ cat stack.json
 ```
 
 ```console
-prakash@vit-pune:~$ cat certifications.txt
+prakash@dev:~$ cat certifications.txt
 AI Agents with LangChain & LLM Apps ............... Udemy
 AWS Cloud Technology Consultant ................... Coursera
 Blockchain Revolution in Financial Services ....... INSEAD / Coursera
@@ -90,16 +90,16 @@ Prompt Engineering Bootcamp ....................... LetsUpgrade
 ```
 
 ```console
-prakash@vit-pune:~$ cat stats.txt
+prakash@dev:~$ cat stats.txt
 leetcode problems solved ...... 485+
 github contributions .......... 307 in the last year
 
-prakash@vit-pune:~$ echo $OFFLINE
+prakash@dev:~$ echo $OFFLINE
 movies, cricket, rap, breaking new tech
 ```
 
 ```console
-prakash@vit-pune:~$ cat contact.txt
+prakash@dev:~$ cat contact.txt
 web       ->  prakashswami.tech
 email     ->  prakashswami.dev@gmail.com
 linkedin  ->  linkedin.com/in/prakash-swami
@@ -109,6 +109,6 @@ leetcode  ->  leetcode.com/u/sprakash_001
 [portfolio](https://prakashswami.tech) &nbsp;/&nbsp; [email](mailto:prakashswami.dev@gmail.com) &nbsp;/&nbsp; [linkedin](https://linkedin.com/in/prakash-swami) &nbsp;/&nbsp; [leetcode](https://leetcode.com/u/sprakash_001) &nbsp;/&nbsp; [medichain live](https://medichain-omega.vercel.app)
 
 ```console
-prakash@vit-pune:~$ exit
+prakash@dev:~$ exit
 logout
 ```
