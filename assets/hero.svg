@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="460" viewBox="0 0 1200 460">
+<defs>
+<radialGradient id="g1" cx="85%" cy="20%" r="55%">
+<stop offset="0" stop-color="#00e5ff" stop-opacity=".28"/>
+<stop offset="1" stop-color="#00e5ff" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="g2" cx="8%" cy="95%" r="55%">
+<stop offset="0" stop-color="#8b5cf6" stop-opacity=".30"/>
+<stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#ffffff"/>
+<stop offset=".45" stop-color="#7df9ff"/>
+<stop offset=".7" stop-color="#a78bfa"/>
+<stop offset="1" stop-color="#ffffff"/>
+<animate attributeName="x1" values="-1;0;-1" dur="8s" repeatCount="indefinite"/>
+<animate attributeName="x2" values="0;2;0" dur="8s" repeatCount="indefinite"/>
+</linearGradient>
+<linearGradient id="scan" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#00e5ff" stop-opacity="0"/>
+<stop offset=".85" stop-color="#00e5ff" stop-opacity=".12"/>
+<stop offset="1" stop-color="#00e5ff" stop-opacity="0"/>
+</linearGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+<path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".045"/>
+</pattern>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+<feGaussianBlur stdDeviation="6" result="b"/>
+<feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+<filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+<feGaussianBlur stdDeviation="2.5" result="b"/>
+<feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+<clipPath id="card"><rect width="1200" height="460" rx="28"/></clipPath>
+<style>
+.mono{font-family:'Cascadia Code','JetBrains Mono',Consolas,'SFMono-Regular',Menlo,monospace}
+.sans{font-family:'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif}
+.in{opacity:0;animation:in .9s cubic-bezier(.2,.8,.2,1) forwards}
+@keyframes in{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.d1{animation-delay:.1s}.d2{animation-delay:.35s}.d3{animation-delay:.6s}.d4{animation-delay:.9s}.d5{animation-delay:1.2s}.d6{animation-delay:1.5s}
+.blink{animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.pulse{transform-origin:center;transform-box:fill-box;animation:pulse 1.8s ease-out infinite}
+@keyframes pulse{0%{transform:scale(1);opacity:.9}100%{transform:scale(3.2);opacity:0}}
+.spin{transform-origin:930px 215px;animation:spin 40s linear infinite}
+.spinr{transform-origin:930px 215px;animation:spin 26s linear infinite reverse}
+@keyframes spin{to{transform:rotate(360deg)}}
+.float{animation:float 6s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-8px)}}
+.scan{animation:scan 6s linear infinite}
+@keyframes scan{from{transform:translateY(-120px)}to{transform:translateY(480px)}}
+</style>
+</defs>
+<g clip-path="url(#card)">
+<rect width="1200" height="460" fill="#05070d"/>
+<rect width="1200" height="460" fill="url(#grid)"/>
+<rect width="1200" height="460" fill="url(#g1)"/>
+<rect width="1200" height="460" fill="url(#g2)"/>
+<rect class="scan" width="1200" height="120" fill="url(#scan)"/>
+<!-- top bar -->
+<g class="mono in d1" font-size="13" fill="#6b7a90">
+<circle cx="44" cy="40" r="5" fill="#ff5f57"/><circle cx="62" cy="40" r="5" fill="#febc2e"/><circle cx="80" cy="40" r="5" fill="#28c840"/>
+<text x="104" y="45">~/sprakash2006 — profile.v2026</text>
+<text x="1156" y="45" text-anchor="end">PUNE, IN · 18.52°N 73.85°E</text>
+</g>
+<!-- left copy -->
+<g class="mono in d2" font-size="15" fill="#00e5ff" letter-spacing="3">
+<text x="64" y="118">// HELLO, WORLD. I'M</text>
+</g>
+<g class="sans in d3" font-weight="800" fill="url(#name)" letter-spacing="-2">
+<text x="58" y="208" font-size="104">PRAKASH</text>
+<text x="58" y="300" font-size="104">SWAMI<tspan fill="#00e5ff">.</tspan></text>
+</g>
+<g class="mono in d4" font-size="19" fill="#c9d4e5">
+<text x="64" y="346">full-stack engineer <tspan fill="#3b4558">/</tspan> CTO @ MediChain <tspan fill="#3b4558">/</tspan> AI builder<tspan class="blink" fill="#00e5ff">▌</tspan></text>
+</g>
+<!-- status pill -->
+<g class="in d5">
+<rect x="64" y="372" width="250" height="40" rx="20" fill="#0b1a14" stroke="#1f6f4a"/>
+<circle class="pulse" cx="88" cy="392" r="6" fill="#2ee59d"/>
+<circle cx="88" cy="392" r="6" fill="#2ee59d"/>
+<text class="mono" x="104" y="397" font-size="14" fill="#2ee59d" letter-spacing="1.5">OPEN TO WORK · 2026</text>
+</g>
+<g class="in d6 mono" font-size="13" fill="#6b7a90">
+<text x="338" y="397">488 LeetCode <tspan fill="#3b4558">·</tspan> 8.84 CGPA <tspan fill="#3b4558">·</tspan> 1 startup <tspan fill="#3b4558">·</tspan> ∞ caffeine</text>
+</g>
+<!-- right: orbit system -->
+<g class="float">
+<g opacity=".9">
+<circle cx="930" cy="215" r="170" fill="none" stroke="#ffffff" stroke-opacity=".06"/>
+<circle cx="930" cy="215" r="125" fill="none" stroke="#00e5ff" stroke-opacity=".18" stroke-dasharray="2 8"/>
+<circle cx="930" cy="215" r="80" fill="none" stroke="#a78bfa" stroke-opacity=".22"/>
+</g>
+<g>
+<animateMotion dur="36s" begin="-0s" repeatCount="indefinite" path="M930,45 a170,170 0 1 1 0,340 a170,170 0 1 1 0,-340"/>
+<rect x="-45.0" y="-15" width="90" height="30" rx="15" fill="#0d1422" stroke="#00e5ff" stroke-opacity=".6"/>
+<text class="mono" x="0" y="5" font-size="13" text-anchor="middle" fill="#7df9ff">React</text>
+</g>
+<g>
+<animateMotion dur="36s" begin="-12s" repeatCount="indefinite" path="M930,45 a170,170 0 1 1 0,340 a170,170 0 1 1 0,-340"/>
+<rect x="-50.0" y="-15" width="100" height="30" rx="15" fill="#0d1422" stroke="#a78bfa" stroke-opacity=".6"/>
+<text class="mono" x="0" y="5" font-size="13" text-anchor="middle" fill="#c4b5fd">Solidity</text>
+</g>
+<g>
+<animateMotion dur="36s" begin="-24s" repeatCount="indefinite" path="M930,45 a170,170 0 1 1 0,340 a170,170 0 1 1 0,-340"/>
+<rect x="-48.0" y="-15" width="96" height="30" rx="15" fill="#0d1422" stroke="#2ee59d" stroke-opacity=".6"/>
+<text class="mono" x="0" y="5" font-size="13" text-anchor="middle" fill="#86efc0">Node.js</text>
+</g>
+<g>
+<animateMotion dur="24s" begin="-4s" repeatCount="indefinite" path="M930,90 a125,125 0 1 0 0,250 a125,125 0 1 0 0,-250"/>
+<rect x="-58.0" y="-15" width="116" height="30" rx="15" fill="#0d1422" stroke="#f59e0b" stroke-opacity=".6"/>
+<text class="mono" x="0" y="5" font-size="13" text-anchor="middle" fill="#fcd34d">LangChain</text>
+</g>
+<g>
+<animateMotion dur="24s" begin="-16s" repeatCount="indefinite" path="M930,90 a125,125 0 1 0 0,250 a125,125 0 1 0 0,-250"/>
+<rect x="-48.0" y="-15" width="96" height="30" rx="15" fill="#0d1422" stroke="#00e5ff" stroke-opacity=".6"/>
+<text class="mono" x="0" y="5" font-size="13" text-anchor="middle" fill="#7df9ff">Next.js</text>
+</g>
+<circle r="4" fill="#a78bfa" filter="url(#soft)"><animateMotion dur="10s" repeatCount="indefinite" path="M930,135 a80,80 0 1 1 0,160 a80,80 0 1 1 0,-160"/></circle>
+<!-- core hexagon -->
+<g filter="url(#glow)">
+<polygon points="930,163 975,189 975,241 930,267 885,241 885,189" fill="#07101c" stroke="#00e5ff" stroke-width="2"/>
+</g>
+<polygon points="930,178 962,196 962,234 930,252 898,234 898,196" fill="none" stroke="#a78bfa" stroke-opacity=".6">
+<animate attributeName="stroke-opacity" values=".2;.9;.2" dur="3s" repeatCount="indefinite"/>
+</polygon>
+<text class="sans" x="930" y="226" text-anchor="middle" font-size="30" font-weight="800" fill="#ffffff" letter-spacing="1">PS</text>
+</g>
+<rect x=".5" y=".5" width="1199" height="459" rx="28" fill="none" stroke="#ffffff" stroke-opacity=".08"/>
+</g>
+</svg>
