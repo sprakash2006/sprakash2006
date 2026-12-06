@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330">
+<defs>
+<linearGradient id="line" gradientUnits="userSpaceOnUse" x1="100" y1="0" x2="1100" y2="0">
+<stop offset="0" stop-color="#8b5cf6"/><stop offset=".5" stop-color="#00e5ff"/><stop offset="1" stop-color="#2ee59d"/>
+</linearGradient>
+<radialGradient id="g" cx="50%" cy="0%" r="70%">
+<stop offset="0" stop-color="#00e5ff" stop-opacity=".10"/><stop offset="1" stop-color="#00e5ff" stop-opacity="0"/>
+</radialGradient>
+<filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+<feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+<clipPath id="c"><rect width="1200" height="330" rx="26"/></clipPath>
+<style>
+.mono{font-family:'Cascadia Code','JetBrains Mono',Consolas,'SFMono-Regular',Menlo,monospace}
+.sans{font-family:'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif}
+.draw{stroke-dasharray:1000;stroke-dashoffset:1000;animation:draw 2.4s cubic-bezier(.6,0,.2,1) .3s forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.pop{opacity:0;animation:pop .6s ease-out forwards}
+@keyframes pop{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.a1{animation-delay:.4s}.a2{animation-delay:1s}.a3{animation-delay:1.6s}.a4{animation-delay:2.2s}.a5{animation-delay:2.8s}
+.ring{transform-box:fill-box;transform-origin:center;animation:ring 2s ease-out infinite}
+@keyframes ring{from{transform:scale(1);opacity:.8}to{transform:scale(2.6);opacity:0}}
+</style>
+</defs>
+<g clip-path="url(#c)">
+<rect width="1200" height="330" fill="#060912"/>
+<rect width="1200" height="330" fill="url(#g)"/>
+<g transform="translate(0,-20)">
+<text class="mono" x="56" y="62" font-size="14" fill="#00e5ff" letter-spacing="3">THE JOURNEY SO FAR</text>
+<path class="draw" d="M100 190 H1100" stroke="url(#line)" stroke-width="3" fill="none" pathLength="1000"/>
+<g class="mono">
+<!-- 1 -->
+<g class="pop a1">
+<circle cx="140" cy="190" r="9" fill="#060912" stroke="#8b5cf6" stroke-width="3"/>
+<text x="140" y="150" text-anchor="middle" font-size="13" fill="#8b5cf6">2024</text>
+<text class="sans" x="140" y="238" text-anchor="middle" font-size="18" font-weight="700" fill="#e6edf3">VIT Pune</text>
+<text x="140" y="262" text-anchor="middle" font-size="12" fill="#6b7a90">B.Tech Comp. Engg.</text>
+<text x="140" y="280" text-anchor="middle" font-size="12" fill="#6b7a90">CGPA 8.84</text>
+</g>
+<!-- 2 -->
+<g class="pop a2">
+<circle cx="365" cy="190" r="9" fill="#060912" stroke="#7c8cf8" stroke-width="3"/>
+<text x="365" y="150" text-anchor="middle" font-size="13" fill="#7c8cf8">2025</text>
+<text class="sans" x="365" y="238" text-anchor="middle" font-size="18" font-weight="700" fill="#e6edf3">MediChain</text>
+<text x="365" y="262" text-anchor="middle" font-size="12" fill="#6b7a90">Co-founded · CTO</text>
+<text x="365" y="280" text-anchor="middle" font-size="12" fill="#6b7a90">Flutter · Solidity · IPFS</text>
+</g>
+<!-- 3 -->
+<g class="pop a3">
+<circle cx="590" cy="190" r="9" fill="#060912" stroke="#38bdf8" stroke-width="3"/>
+<text x="590" y="150" text-anchor="middle" font-size="13" fill="#38bdf8">SEPT 2025</text>
+<text class="sans" x="590" y="238" text-anchor="middle" font-size="18" font-weight="700" fill="#e6edf3">ICON · VIT Pune</text>
+<text x="590" y="262" text-anchor="middle" font-size="12" fill="#6b7a90">Website Secretary</text>
+<text x="590" y="280" text-anchor="middle" font-size="12" fill="#6b7a90">led club website</text>
+</g>
+<!-- 4 -->
+<g class="pop a4">
+<circle cx="815" cy="190" r="9" fill="#060912" stroke="#00e5ff" stroke-width="3"/>
+<text x="815" y="150" text-anchor="middle" font-size="13" fill="#00e5ff">MAY–OCT 2026</text>
+<text class="sans" x="815" y="238" text-anchor="middle" font-size="18" font-weight="700" fill="#e6edf3">Career Craftly</text>
+<text x="815" y="262" text-anchor="middle" font-size="12" fill="#6b7a90">Web Developer Intern</text>
+<text x="815" y="280" text-anchor="middle" font-size="12" fill="#6b7a90">Next.js · Postgres · Gemini</text>
+</g>
+<!-- 5 -->
+<g class="pop a5">
+<circle class="ring" cx="1040" cy="190" r="10" fill="none" stroke="#2ee59d" stroke-width="2"/>
+<circle cx="1040" cy="190" r="10" fill="#2ee59d" filter="url(#glow)"/>
+<text x="1040" y="150" text-anchor="middle" font-size="13" fill="#2ee59d">NEXT</text>
+<text class="sans" x="1040" y="238" text-anchor="middle" font-size="18" font-weight="700" fill="#2ee59d">Your team?</text>
+<text x="1040" y="262" text-anchor="middle" font-size="12" fill="#6b7a90">SDE / full-stack roles</text>
+<text x="1040" y="280" text-anchor="middle" font-size="12" fill="#6b7a90">open to work</text>
+</g>
+</g>
+</g>
+<rect x=".5" y=".5" width="1199" height="329" rx="26" fill="none" stroke="#ffffff" stroke-opacity=".08"/>
+</g>
+</svg>
