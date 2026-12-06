@@ -1,105 +1,160 @@
-<h1 align="center">Hi 👋, I'm Prakash Swami</h1>
+<!-- ═══════════════════════  HEADER  ═══════════════════════ -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:00e5ff&height=220&section=header&text=Prakash%20Swami&fontSize=68&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%E2%80%A2%20Builder%20%E2%80%A2%20CTO%20%40%20MediChain&descAlignY=60&descSize=18&animation=fadeIn" width="100%"/>
 
-<p>
-	<img src = "https://komarev.com/ghpvc/?username=sprakash2006&style=plastic&color=blueviolet" alt = "Profile Views"/>
-  <img src="https://img.shields.io/badge/Lives-India-success" />
-  <img src="https://img.shields.io/badge/Languages-English, Hindi, Marathi-brightgreen" />
+<p align="center">
+  <a href="https://prakashswami.tech">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=00E5FF&center=true&vCenter=true&width=720&lines=I+ship+products%2C+not+just+projects.;Patient-owned+health+records+on+Polygon+%E2%9B%93%EF%B8%8F;LLM+agents+%2B+RAG+pipelines+%F0%9F%A4%96;485%2B+LeetCode+problems+and+counting+%F0%9F%A7%A0;Open+to+work+%E2%80%A2+Pune%2C+India+%F0%9F%87%AE%F0%9F%87%B3" alt="typing" />
+  </a>
 </p>
 
-<br>
-
-## 𝗔𝗯𝗼𝘂𝘁 𝗠𝗲
-
-𝗜’𝗺 𝗮 𝗽𝗮𝘀𝘀𝗶𝗼𝗻𝗮𝘁𝗲 𝗱𝗲𝘃𝗲𝗹𝗼𝗽𝗲𝗿 𝗳𝗼𝗰𝘂𝘀𝗲𝗱 𝗼𝗻 𝗪𝗲𝗯 𝗗𝗲𝘃𝗲𝗹𝗼𝗽𝗺𝗲𝗻𝘁, 𝗗𝗮𝘁𝗮 𝗦𝘁𝗿𝘂𝗰𝘁𝘂𝗿𝗲𝘀 & 𝗔𝗹𝗴𝗼𝗿𝗶𝘁𝗵𝗺𝘀, 𝗮𝗻𝗱 𝗲𝘅𝗽𝗹𝗼𝗿𝗶𝗻𝗴 𝗕𝗹𝗼𝗰𝗸𝗰𝗵𝗮𝗶𝗻 𝗮𝗻𝗱 𝗗𝗮𝘁𝗮 𝗦𝗰𝗶𝗲𝗻𝗰𝗲.  
-𝗜 𝗹𝗼𝘃𝗲 𝗯𝘂𝗶𝗹𝗱𝗶𝗻𝗴 𝗿𝗲𝗮𝗹-𝘄𝗼𝗿𝗹𝗱 𝗽𝗿𝗼𝗷𝗲𝗰𝘁𝘀, 𝗹𝗲𝗮𝗿𝗻𝗶𝗻𝗴 𝗻𝗲𝘄 𝘁𝗲𝗰𝗵𝗻𝗼𝗹𝗼𝗴𝗶𝗲𝘀, 𝗮𝗻𝗱 𝘁𝘂𝗿𝗻𝗶𝗻𝗴 𝗶𝗱𝗲𝗮𝘀 𝗶𝗻𝘁𝗼 𝘄𝗼𝗿𝗸𝗶𝗻𝗴 𝗽𝗿𝗼𝗱𝘂𝗰𝘁𝘀. 🚀
-
-<br>
-
-### 🤝🏻 &nbsp;Connect with Me
-
-<p>
-<a href="https://www.linkedin.com/in/prakash-swami/"><img src="https://img.shields.io/badge/-Prakash%20Swami%20-0077B5?style=flat&logo=Linkedin&logoColor=white"/></a>
-<a href="mailto:prakashswami.dev@gmail.com"><img src="https://img.shields.io/badge/-prakashswami.dev@gmail.com-D14836?style=flat&logo=Gmail&logoColor=white"/></a>
-<a href="https://instagram.com/sprakash_01"><img src="https://img.shields.io/badge/-@sprakash_01_-E4405F?style=flat&logo=Instagram&logoColor=white"/></a>
-
+<p align="center">
+  <a href="https://prakashswami.tech"><img src="https://img.shields.io/badge/Portfolio-prakashswami.tech-00E5FF?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0d1117"/></a>
+  <a href="https://linkedin.com/in/prakash-swami"><img src="https://img.shields.io/badge/LinkedIn-prakash--swami-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117"/></a>
+  <a href="mailto:prakashswami.dev@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1117"/></a>
+  <a href="https://leetcode.com/u/sprakash_001"><img src="https://img.shields.io/badge/LeetCode-485%2B%20solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=0d1117"/></a>
 </p>
 
-<br>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=sprakash2006&style=flat-square&color=1f6feb&label=PROFILE+VIEWS" />
+  <img src="https://img.shields.io/badge/STATUS-OPEN%20TO%20WORK-2ea043?style=flat-square" />
+</p>
 
-### 🌐&nbsp;Tech Stack
+---
 
-<div class="tech-grid">
+## `$ whoami`
 
-  
-  <div>
-    <table>
-      <tr><th>Programming Languages</th></tr>
-      <tr>
-        <td><img src="https://skillicons.dev/icons?i=c,cpp,java,js,python,dart,solidity" /></td>
-      </tr>
-    </table>
-  </div>
+```js
+const prakash = {
+  role:       "Full-Stack Developer · CTO & Co-Founder @ MediChain",
+  education:  "B.Tech Computer Engineering @ VIT Pune (2024–28) · CGPA 8.84",
+  location:   "Pune, India 🇮🇳",
+  building:   ["Patient-owned medical records on-chain", "AI agents that actually do work"],
+  stack:      { frontend: "React / Next.js", backend: "Node.js / PostgreSQL", ai: "LangChain / RAG" },
+  offline:    ["🎬 movies", "🏏 cricket", "🎧 rap", "🛠️ breaking new tech"],
+  lookingFor: "SDE / Full-Stack roles where I can ship fast and own things end-to-end",
+};
+```
 
-  <div>
-    <table>
-      <tr><th>Frontend</th><th>Backend</th></tr>
-      <tr>
-        <td>
-          <img src="https://skillicons.dev/icons?i=html,css,tailwind,react,nextjs" />
-          <img src="https://go-skill-icons.vercel.app/api/icons?i=gsap">
-        </td>
-        <td><img src="https://skillicons.dev/icons?i=nodejs,express,django,flask,fastapi" /></td>
-      </tr>
-    </table>
-  </div>
+---
 
-<div>
-  <table>
-    <tr>
-      <th>Databases</th>
-      <th>App Development</th>
-    </tr>
-    <tr>
-      <td>
-        <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,firebase,supabase" />
-      </td>
-      <td>
-        <div style="display: flex; align-items: center; gap: 20px;">
-          <img src="https://skillicons.dev/icons?i=androidstudio,flutter,dart" />
-          <img src="https://go-skill-icons.vercel.app/api/icons?i=reactnative" />
-        </div>
-      </td>
-    </tr>
-  </table>
-</div>
+## 🚀 Flagship — MediChain
 
-  <div>
-    <table>
-      <tr><th>Data Science, AI & ML</th><th>Blockchain Technology</th></tr>
-      <tr>
-        <td><img src="https://go-skill-icons.vercel.app/api/icons?i=python,numpy,pandas,matplotlib"></td>
-		<td><img src="https://repository-images.githubusercontent.com/59065830/b62be480-45d2-11ea-9989-803db0f9c44d" width="50" style="padding:5px; border-radius:10px;"/>
-			<img src="https://skillicons.dev/icons?i=solidity" /></td>
-      </tr>
-    </table>
-	  
-  </div>
+<table>
+<tr>
+<td width="60%">
 
-  <div>
-    <table>
-      <tr><th>Dev Tools</th></tr>
-      <tr>
-        <td><img src="https://skillicons.dev/icons?i=git,github,npm,postman,vscode,arduino,figma,anaconda" /></td>
-      </tr>
-    </table>
-  </div>
+**Your health records. Your keys. Your chain.**
 
-</div>
-<br>
+MediChain gives patients true ownership of their medical history.
 
-<img src="https://github.com/sprakash2006/sprakash2006/blob/output/snake.svg" alt="Snake animation" />
+- 🔐 **AES-256 encrypted** records stored on **IPFS**
+- ⛓️ Every access logged as an **on-chain audit trail** on **Polygon**
+- ⛽ **Gasless UX** via an **ERC-2771 relayer** — users never touch crypto
+- 🩺 Secure, read-only **doctor viewer**
+- 📱 Flutter app · 💻 React web portal · 🧠 Node.js backend · 📜 Solidity contracts
 
+<a href="https://medichain-omega.vercel.app"><img src="https://img.shields.io/badge/Live%20Demo-→-00E5FF?style=for-the-badge&labelColor=0d1117"/></a>
+<a href="https://github.com/medichain-connect-app"><img src="https://img.shields.io/badge/Source-GitHub-white?style=for-the-badge&logo=github&logoColor=black&labelColor=0d1117"/></a>
 
- | Repository Activity Trends |
-| ----------- |
-|![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sprakash2006&theme=github_dark)|
+</td>
+<td width="40%" align="center">
+
+`Flutter` `React` `Node.js`<br/>
+`Solidity` `Polygon` `IPFS`<br/>
+`Supabase` `ERC-2771`
+
+<br/>
+
+**Role:** CTO & Co-Founder<br/>
+**Since:** 2025
+
+</td>
+</tr>
+</table>
+
+### 🧪 More things I've built
+
+<p align="center">
+  <img src="https://img.shields.io/badge/The%20GP%20Edge-161b22?style=for-the-badge&labelColor=0d1117"/>
+  <img src="https://img.shields.io/badge/AI%20Business%20Analyst%20Agent-161b22?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/SolarMitra-161b22?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Inboxly-161b22?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/GharBudget-161b22?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/PaperTrail-161b22?style=for-the-badge"/>
+</p>
+
+> 👉 Full details and demos at **[prakashswami.tech](https://prakashswami.tech)**
+
+---
+
+## 💼 Experience
+
+```
+▸ MediChain ................................ CTO & Co-Founder          2025 – now
+    Architected the whole platform: Flutter + React + Node.js + Solidity on Polygon
+
+▸ Career Craftly ........................... Web Developer Intern      May – Oct 2026
+    Built a GP SaaS: role-based auth, REST APIs, AI-powered Medicare (MBS) billing,
+    exam-prep system with PDF reports  →  Next.js · TypeScript · PostgreSQL · Gemini
+
+▸ Indus Connect (ICON), VIT Pune ........... Website Secretary         Sept 2025
+    Led the club website's development, content, and maintenance docs
+```
+
+---
+
+## 🧰 Tech Arsenal
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,ts,cpp,py,react,nextjs,html,css,tailwind&perline=9" /><br/>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,postgres,supabase,firebase,redis,solidity,flutter&perline=8" /><br/>
+  <img src="https://skillicons.dev/icons?i=git,github,postman,vscode,vercel,aws&perline=6" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
+  <img src="https://img.shields.io/badge/LangGraph-0d1117?style=for-the-badge&logo=langchain&logoColor=00E5FF"/>
+  <img src="https://img.shields.io/badge/OpenAI%20API-412991?style=for-the-badge&logo=openai&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Gemini%20API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white"/>
+  <img src="https://img.shields.io/badge/RAG-FF6F00?style=for-the-badge&logoColor=white"/>
+  <img src="https://img.shields.io/badge/ChromaDB-FF4F64?style=for-the-badge&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+</p>
+
+---
+
+## 📊 By the numbers
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=sprakash2006&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00E5FF&icon_color=1f6feb&include_all_commits=true&count_private=true" />
+  <img height="170" src="https://streak-stats.demolab.com?user=sprakash2006&theme=tokyonight&hide_border=true&background=0d1117&ring=00E5FF&fire=1f6feb&currStreakLabel=00E5FF" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sprakash2006&bg_color=0d1117&color=00E5FF&line=1f6feb&point=ffffff&area=true&hide_border=true" width="95%"/>
+</p>
+
+<p align="center">
+  <img src="https://leetcard.jacoblin.cool/sprakash_001?theme=dark&font=JetBrains%20Mono&ext=heatmap&border=0&radius=12" />
+</p>
+
+---
+
+## 🏅 Certifications
+
+- 🤖 **AI Agents with LangChain & LLM Apps** — Udemy
+- ☁️ **AWS Cloud Technology Consultant** — Coursera
+- ⛓️ **Blockchain Revolution in Financial Services** — INSEAD (Coursera)
+- 🌐 **Complete Full Stack Web Development Bootcamp** — Udemy
+- 📈 **The Ultimate Job Ready Data Science Course** — CodeWithHarry
+- ✍️ **Prompt Engineering Bootcamp** — LetsUpgrade
+
+---
+
+<p align="center">
+  <b>Got a hard problem, a wild idea, or an open role?</b><br/>
+  <a href="mailto:prakashswami.dev@gmail.com">Let's build something →</a>
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00e5ff,50:1f6feb,100:0d1117&height=120&section=footer" width="100%"/>
