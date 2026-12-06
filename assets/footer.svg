@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260">
+<defs>
+<linearGradient id="t" x1="0" x2="1">
+<stop offset="0" stop-color="#ffffff"/><stop offset=".5" stop-color="#7df9ff"/><stop offset="1" stop-color="#c4b5fd"/>
+<animate attributeName="x1" values="-1;0;-1" dur="7s" repeatCount="indefinite"/>
+<animate attributeName="x2" values="0;2;0" dur="7s" repeatCount="indefinite"/>
+</linearGradient>
+<radialGradient id="g" cx="50%" cy="120%" r="80%">
+<stop offset="0" stop-color="#00e5ff" stop-opacity=".25"/><stop offset=".5" stop-color="#8b5cf6" stop-opacity=".12"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+</radialGradient>
+<clipPath id="c"><rect width="1200" height="260" rx="26"/></clipPath>
+<style>
+.mono{font-family:'Cascadia Code','JetBrains Mono',Consolas,'SFMono-Regular',Menlo,monospace}
+.sans{font-family:'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif}
+.w{animation:w 6s ease-in-out infinite}
+@keyframes w{50%{transform:translateX(-60px)}}
+</style>
+</defs>
+<g clip-path="url(#c)">
+<rect width="1200" height="260" fill="#060912"/>
+<rect width="1200" height="260" fill="url(#g)"/>
+<path class="w" d="M0 220 Q150 190 300 220 T600 220 T900 220 T1200 220 T1500 220 V260 H0Z" fill="#00e5ff" fill-opacity=".08"/>
+<path class="w" style="animation-duration:9s;animation-direction:reverse" d="M0 235 Q150 210 300 235 T600 235 T900 235 T1200 235 T1500 235 V260 H0Z" fill="#8b5cf6" fill-opacity=".12"/>
+<text class="mono" x="600" y="70" text-anchor="middle" font-size="14" fill="#00e5ff" letter-spacing="4">// END OF FILE — BUT NOT THE STORY</text>
+<text class="sans" x="600" y="138" text-anchor="middle" font-size="52" font-weight="800" fill="url(#t)" letter-spacing="-1">Let's build something unforgettable.</text>
+<text class="mono" x="600" y="182" text-anchor="middle" font-size="16" fill="#8b98ad">prakashswami.dev@gmail.com  <tspan fill="#3b4558">·</tspan>  prakashswami.tech</text>
+<rect x=".5" y=".5" width="1199" height="259" rx="26" fill="none" stroke="#ffffff" stroke-opacity=".08"/>
+</g>
+</svg>
